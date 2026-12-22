@@ -1,0 +1,55 @@
+# Harbor Management System (Liman Yönetim Sistemi)
+
+C# ve Windows Forms (.NET Framework 4.7.2) kullanılarak geliştirilmiş masaüstü tabanlı bir liman yönetim uygulamasıdır. Gemi, rıhtım, personel, yanaşma koordinasyonu ve raporlama süreçlerini tek bir arayüzden yönetmeyi sağlar.
+
+---
+
+## Özellikler
+
+* **Gemi Yönetimi (`GemiFormu`):** Gemi kayıtlarını ekleme, düzenleme ve türlerine göre takip etme (`Gemi`, `GemiTurleri`).
+* **Rıhtım Yönetimi (`RihtimFormu`):** Rıhtım bilgilerini ve durumlarını yönetme.
+* **Personel Yönetimi (`PersonelFormu`):** Liman personel kayıtlarını düzenleme ve takip etme.
+* **Koordinasyon (`KoordinasyonFormu`):** Gemilerin rıhtımlara yanaşma kayıtlarını (`YanasmaKaydi`) planlama ve yönetme.
+* **Raporlama (`RaporFormu`):** Liman operasyonlarına ilişkin özet raporları görüntüleme.
+
+---
+
+## Proje Yapısı
+
+```text
+HarborManagementSystem/
+├── HarborManagementSystem.slnx
+├── .gitignore
+└── HarborManagementSystem/
+    ├── AnaForm.cs
+    ├── App.config
+    ├── Program.cs
+    ├── Forms/
+    │   ├── GemiFormu.cs
+    │   ├── KoordinasyonFormu.cs
+    │   ├── PersonelFormu.cs
+    │   ├── RaporFormu.cs
+    │   └── RihtimFormu.cs
+    ├── Models/
+    │   ├── Gemi.cs
+    │   ├── GemiTurleri.cs
+    │   ├── IArayuzler.cs
+    │   ├── Personel.cs
+    │   ├── Rihtim.cs
+    │   └── YanasmaKaydi.cs
+    ├── Services/
+    │   └── LimanYoneticisi.cs
+    └── Properties/
+Kullanılan Teknolojiler
+Dil: C#
+Arayüz: Windows Forms (WinForms)
+Çatı: .NET Framework 4.7.2
+IDE: Visual Studio
+Kurulum ve Çalıştırma
+Depoyu bilgisayarınıza indirin veya klonlayın:
+git clone [https://github.com/alibirkandemir/HarborManagementSystem.git](https://github.com/alibirkandemir/HarborManagementSystem.git)
+HarborManagementSystem.slnx dosyasını Visual Studio ile açın.
+Gerekli ise .NET Framework 4.7.2 hedef paketinin kurulu olduğundan emin olun.
+F5 tuşuna basarak veya Start butonuna tıklayarak uygulamayı çalıştırın.
+Geliştirici               Ali Birkan Demir — GitHub
+Ali Birkan Demir — GitHub
